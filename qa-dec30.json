@@ -1,0 +1,48 @@
+{
+  "site": "usa-glokorecalmpod",
+  "dashes": 0,
+  "em_dashes": 0,
+  "en_dashes": 0,
+  "spaced_hyphens": 0,
+  "banned_count": 0,
+  "banned_hits": [],
+  "missing_stops_count": 0,
+  "missing_stops_sample": [],
+  "prefix_dupes": [],
+  "excl_in_p": 0,
+  "missing_imgs": [],
+  "max_sibling_overlap": 7.01,
+  "sibling_overlaps": {
+    "us-glokorecalmpod": 7.01,
+    "glokorecalmpod": 5.44,
+    "glokore-calmpod": 5.49,
+    "en-glokorecalmpod": 5.63
+  },
+  "identical_sents": {
+    "us-glokorecalmpod": [
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the glokore calmpod buy now button",
+      "regular price 9999each today from 2999each get your discounted pack now whats in the box",
+      "regular price 9999each only for 2999each hurry up"
+    ],
+    "glokorecalmpod": [
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the glokore calmpod buy now button",
+      "regular price 9999each today from 2999each get your discounted pack now whats in the box",
+      "regular price 9999each only for 2999each hurry up"
+    ],
+    "glokore-calmpod": [
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the glokore calmpod buy now button",
+      "regular price 9999each today from 2999each get your discounted pack now whats in the box",
+      "regular price 9999each only for 2999each hurry up"
+    ],
+    "en-glokorecalmpod": [
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the glokore calmpod buy now button",
+      "regular price 9999each today from 2999each get your discounted pack now whats in the box",
+      "regular price 9999each only for 2999each hurry up"
+    ]
+  },
+  "word_count": 2062
+}
