@@ -29,3 +29,7 @@
 - Recharges via standard USB cable with no companion app, wires during use, or disposable batteries needed.
 - Designed as a quiet home ear-comfort and pre-bed relaxation routine rather than a noise-masking machine or pill; does not replace an ENT or audiologist evaluation for medical conditions.
 - Direct USA pricing: 1x Starter Pack at $49.99, 2x Pack at $39.99/each ($79.98 total), 4x Family Pack at $29.99/each ($119.96 total), backed by a 60-day money-back guarantee.
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://shop.glokore.com/products/calmpods
